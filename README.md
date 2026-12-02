@@ -1,16 +1,10 @@
 # Bookmarker
 
-A bookmark manager that saves your favorite sites to localStorage. Add a site by
-name and URL, visit it in a new tab, edit it in place, or delete it - everything
-persists between sessions.
+A bookmark manager that keeps your links in this browser. Save a site by name and URL, tag it, then search, sort, edit or delete it, with JSON export and import.
 
 **Live demo:** https://malakmo7amed309.github.io/bookmarker/
 
-## Screenshots
-
-| Desktop | Mobile |
-| --- | --- |
-| ![Desktop](docs/screenshot.png) | ![Mobile](docs/screenshot-mobile.png) |
+![Screenshot](docs/screenshot.png)
 
 ## Features
 
@@ -32,7 +26,3 @@ persists between sessions.
 ## Run locally
 
 Open `index.html` in a browser. No build step.
-
-## Author
-
-Malak Mohamed - [GitHub](https://github.com/malakmo7amed309)
